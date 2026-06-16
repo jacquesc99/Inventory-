@@ -155,5 +155,3 @@ def send_email(recipients, subject, body):
         server.sendmail(SMTP_USER, recipients, msg.as_string())
 
 
-if __name__ == "__main__":
-    app.run(debug=True)
